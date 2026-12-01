@@ -29,6 +29,132 @@ html, body {
     top: -90rem;
 }
 
+.botoes-navegador button.ativo {
+    background-color:  rgba(158, 158, 158, 0.237);
+}
+
+.botao-inicio {
+    background-color: transparent;
+    border: none;
+    position: fixed;
+    left: 20px;
+    top: 173px;
+    border-radius: 30px;
+    height: 50px;
+    padding: 0 40px 0 40px;
+    cursor: pointer;
+    transition: 200ms;
+}
+
+.icone-home {
+    position: relative;
+    width: 40px;
+    left: -25px;
+}
+
+.texto-inicio {
+    position: relative;
+    font-size: 15px;
+    top: -10px;
+    left: 15px;
+   
+}
+
+.botao-inicio:active {
+    transform: scale(0.90);
+}
+
+.botao-novo {
+    background-color: transparent;
+    border: none;
+    position: fixed;
+    left: 20px;
+    top: 240px;
+    height: 50px;
+    border-radius: 30px;
+    padding: 0 40px 0 40px;
+    cursor: pointer;
+    transition: 200ms; 
+}
+
+.icone-novo {
+    position: relative;
+    width: 40px;
+    left: -25px;
+}
+
+.texto-novo {
+    position: relative;
+    font-size: 15px;
+    top: -10px;
+    left: 15px;
+}
+
+.botao-novo:active {
+    transform: scale(0.90);
+}
+
+.botao-pesquisar {
+    background-color: transparent;
+    border: none;
+    position: fixed;
+    left: 20px;
+    top: 310px;
+    height: 50px;
+    border-radius: 30px;
+    padding: 0 40px 0 40px;
+    cursor: pointer;
+    transition: 200ms;
+}
+
+.icone-pesquisar {
+    position: relative;
+    width: 40px;
+    left: -25px;
+}
+
+.texto-pesquisa {
+    position: relative;
+    font-size: 15px;
+    top: -10px; 
+    left: 15px;
+}
+
+.botao-pesquisar:active {
+    transform: scale(0.90);
+}
+
+.botao-conta {
+    background-color: transparent;
+    border: none;
+    position: fixed;
+    left: 20px;
+    top: 378px;
+    height: 50px;
+    border-radius: 30px;
+    padding: 0 40px 0 40px;
+    cursor: pointer;
+    transition: 200ms;
+}
+
+.icone-conta {
+    position: relative;
+    width: 40px;
+    left: -25px;
+}
+
+.texto-conta {
+    position: relative;
+    font-size: 15px;
+    top: -10px; 
+    left: 15px; 
+}
+
+.botao-conta:active {
+    transform: scale(0.90);
+}
+
+
 .comodatario {
     color:  #17458F;
     font-family: Inter;
@@ -300,4 +426,21 @@ html, body {
     color:  rgba(158, 158, 158, 0.902);
     opacity: 1.5;
 }  
+
+.botoes-navegador button span {
+    color: #888;
+    transition: color 200ms;
+}
+
+.botoes-navegador button.ativo span {
+    color: #005CD6;
+}
+
+.botoes-navegador button img {
+    transition: filter 200ms;
+}
+
+.botoes-navegador button.ativo img {
+    filter: invert(59%) sepia(55%) saturate(495%) hue-rotate(159deg) brightness(61%) contrast(300%);
+}
 

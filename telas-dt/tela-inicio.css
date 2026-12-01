@@ -45,7 +45,7 @@ html, body {
 }
 
 .div-menu {
-    background-color: rgba(158, 158, 158, 0.45);;
+    background-color: rgba(158, 158, 158, 0.45);
     position: fixed;
     width: 1px;
     height: 1000px;
@@ -53,11 +53,17 @@ html, body {
     top: -254px;
 }
 
+.botoes-navegador button.ativo {
+    background-color:  rgba(158, 158, 158, 0.237);
+}
+
 .botao-inicio {
     background-color: transparent;
-    border: 1px #17458F;
+    border: none;
+    outline: none;
     position: fixed;
     left: 20px;
+    height: 50px;
     border-radius: 30px;
     padding: 0 40px 0 40px;
     cursor: pointer;
@@ -78,12 +84,17 @@ html, body {
    
 }
 
+.botao-inicio:active {
+    transform: scale(0.90);
+}
+
 .botao-novo {
     background-color: transparent;
     border: none;
     position: fixed;
     left: 20px;
     top: 240px;
+    height: 50px;
     border-radius: 30px;
     padding: 0 40px 0 40px;
     cursor: pointer;
@@ -103,12 +114,17 @@ html, body {
     left: 15px;
 }
 
+.botao-novo:active {
+    transform: scale(0.90);
+}
+
 .botao-pesquisar {
     background-color: transparent;
     border: none;
     position: fixed;
     left: 20px;
     top: 310px;
+    height: 50px;
     border-radius: 30px;
     padding: 0 40px 0 40px;
     cursor: pointer;
@@ -128,12 +144,17 @@ html, body {
     left: 15px;
 }
 
+.botao-pesquisar:active {
+    transform: scale(0.90);
+}
+
 .botao-conta {
     background-color: transparent;
     border: none;
     position: fixed;
     left: 20px;
     top: 378px;
+    height: 50px;
     border-radius: 30px;
     padding: 0 40px 0 40px;
     cursor: pointer;
@@ -151,6 +172,10 @@ html, body {
     font-size: 15px;
     top: -10px; 
     left: 15px; 
+}
+
+.botao-conta:active {
+    transform: scale(0.90);
 }
 
 
@@ -256,4 +281,22 @@ html, body {
 
 .texto-1 {
     font-weight: 200;
+}
+
+
+.botoes-navegador button span {
+    color: #888;
+    transition: color 200ms;
+}
+
+.botoes-navegador button.ativo span {
+    color: #005CD6;
+}
+
+.botoes-navegador button img {
+    transition: filter 200ms;
+}
+
+.botoes-navegador button.ativo img {
+    filter: invert(59%) sepia(55%) saturate(495%) hue-rotate(159deg) brightness(61%) contrast(300%);
 }
