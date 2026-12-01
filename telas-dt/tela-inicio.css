@@ -3,6 +3,15 @@
 html, body {
   overflow: hidden;
   height: 100%;
+  margin: 0%;
+  position: relative;
+}
+
+.textos-saudacao {
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
 }
 
 .logo-rotary {
@@ -14,54 +23,237 @@ html, body {
 .logo-rotary img {
     width: 11rem;
     z-index: 9999;
-    position: relative;
+    position: fixed;
     top: 15px;
+    left: 30px;
 }
 
 .saudacao-inicio {
     color: #17458F;
     font-family: Inter;
-    position: relative;
     font-size: 28px;
-    left: 650px;
-    top: 16px;
+    position: relative;
+    top: 50px;
 }
 
 .nome-inicio {
     color: #F7A81B;
     font-family: Inter;
-    position: relative;
     font-size: 26px;
-    left: 700px;
-    top: -5px;
-    
+    position: relative;
+    top: 5px;
 }
 
-.componentes-inicio {
+.div-menu {
+    background-color: rgba(158, 158, 158, 0.45);;
+    position: fixed;
+    width: 1px;
+    height: 1000px;
+    left: 220px;
+    top: -254px;
+}
+
+.botao-inicio {
+    background-color: transparent;
+    border: 1px #17458F;
+    position: fixed;
+    left: 20px;
+    border-radius: 30px;
+    padding: 0 40px 0 40px;
+    cursor: pointer;
+    transition: 200ms;
+}
+
+.icone-home {
+    position: relative;
+    width: 40px;
+    left: -25px;
+}
+
+.texto-inicio {
+    position: relative;
+    font-size: 15px;
+    top: -10px;
+    left: 15px;
+   
+}
+
+.botao-novo {
+    background-color: transparent;
+    border: none;
+    position: fixed;
+    left: 20px;
+    top: 240px;
+    border-radius: 30px;
+    padding: 0 40px 0 40px;
+    cursor: pointer;
+    transition: 200ms; 
+}
+
+.icone-novo {
+    position: relative;
+    width: 40px;
+    left: -25px;
+}
+
+.texto-novo {
+    position: relative;
+    font-size: 15px;
+    top: -10px;
+    left: 15px;
+}
+
+.botao-pesquisar {
+    background-color: transparent;
+    border: none;
+    position: fixed;
+    left: 20px;
+    top: 310px;
+    border-radius: 30px;
+    padding: 0 40px 0 40px;
+    cursor: pointer;
+    transition: 200ms;
+}
+
+.icone-pesquisar {
+    position: relative;
+    width: 40px;
+    left: -25px;
+}
+
+.texto-pesquisa {
+    position: relative;
+    font-size: 15px;
+    top: -10px; 
+    left: 15px;
+}
+
+.botao-conta {
+    background-color: transparent;
+    border: none;
+    position: fixed;
+    left: 20px;
+    top: 378px;
+    border-radius: 30px;
+    padding: 0 40px 0 40px;
+    cursor: pointer;
+    transition: 200ms;
+}
+
+.icone-conta {
+    position: relative;
+    width: 40px;
+    left: -25px;
+}
+
+.texto-conta {
+    position: relative;
+    font-size: 15px;
+    top: -10px; 
+    left: 15px; 
+}
+
+
+.botao-componentes {
     display: grid;
     justify-content: center;
     align-items: center;
-    gap: 20px;
-}
-
-.componentes-inicio img {
-    width: 30rem;
+    gap: 130px;
     z-index: 9999;
-    position: relative;
-   
 }
 
 .botao-componentes {
-   
-    display: grid;
-    justify-content: center;
+    position: static;
+}
+
+.botao-estoque {
+    background-color:  rgb(247, 168, 27);
+    border: none;
+    color: aliceblue;
+    position: absolute;
+    display: inline-flex;
+    justify-content: space-between;
     align-items: center;
-    position: relative;
-    gap: 130px;
-    top: -320px;
+    box-sizing: border-box;
+    font-weight: bold;
+    font-size: 23px;
+    width: 482px;
+    height: 112px;
+    padding: 0 90px 0 80px;
+    top: 220px;
+    left: 530px;
+    border-radius: 17px;
+    cursor: pointer;
+    transition: 200ms;
     z-index: 9999;
-    padding: 10px 50px;
+}
 
 
+#img-estoque {
+    position: relative;
+    width: 70px;
+    height: auto;
 
+}
+
+.botao-estoque:active {
+    transform: scale(0.90);
+}
+
+.botao-contratos {
+    background-color:  #1F79CD;
+    border: none;
+    color: aliceblue;
+    position: absolute;
+    display: inline-flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: left;
+    box-sizing: border-box;
+    font-weight: bold;
+    font-size: 23px;
+    width: 482px;
+    height: 112px;
+    padding: 0 83px 0 80px;
+    top: 360px;
+    left: 530px;
+    border-radius: 17px;
+    cursor: pointer;
+    transition: 200ms;
+    z-index: 9999;
+}
+
+.botao-contratos:active {
+    transform: scale(0.90);
+}
+
+.botao-economizou {
+    background-color:  #0FB568;
+    border: none;
+    color: aliceblue;
+    position: absolute;
+    display: inline-flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: left;
+    box-sizing: border-box;
+    font-weight: bold;
+    font-size: 23px;
+    width: 482px;
+    height: 112px;
+    padding: 0 66px 0 80px;
+    top: 500px;
+    left: 530px;
+    border-radius: 17px;
+    cursor: pointer;
+    transition: 200ms;
+    z-index: 9999;
+}
+
+.botao-economizou:active {
+    transform: scale(0.90);
+}
+
+.texto-1 {
+    font-weight: 200;
 }

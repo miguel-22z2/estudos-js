@@ -1,0 +1,303 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap');
+
+
+html, body {
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+.logo-rotary {
+    display: flex;
+    justify-content: start;
+    align-items: start;
+}
+
+.logo-rotary img {
+    width: 11rem;
+    z-index: 9999;
+    position: relative;
+    top: 7px;
+    left: 22px;
+}
+
+.div-menu {
+    background-color: rgba(158, 158, 158, 0.45);
+    position: relative;
+    width: 0.5px;
+    height: 100rem;
+    left: 212px;
+    top: -90rem;
+}
+
+.comodatario {
+    color:  #17458F;
+    font-family: Inter;
+    font-size: 13px;
+    position: relative;
+    left: 253px;
+    top: -45px;
+}
+
+.div-nome-cpf {
+    position: relative;
+    left: 253px;
+    top: -50px;
+}
+
+.nome {
+    font-family: Inter;
+    font-size: 15px;
+    font-weight: 400;
+    position: relative;
+    top: 15px;
+}
+
+.nome-comodatario {
+    border: 1px solid rgba(158, 158, 158, 0.328);
+    border-radius: 5px;
+    position: relative;
+    padding-left: 10px;
+    box-sizing: border-box;
+    padding: 8px 20px;
+    outline: none;
+    transition: 90ms;
+}
+
+.nome-comodatario:focus {
+    border: 2px solid #17458F;
+}
+
+.nome-comodatario::placeholder {
+    color:  rgba(158, 158, 158, 0.902);
+    opacity: 1.5;
+}
+
+.cpf {
+    font-family: Inter;
+    font-size: 15px;
+    font-weight: 400;
+    position: relative;
+    top: 15px;
+}
+
+.cpf-comodatario {
+    border: 1px solid rgba(158, 158, 158, 0.328);
+    border-radius: 5px;
+    position: relative;
+    padding-left: 10px;
+    box-sizing: border-box;
+    padding: 8px 20px;
+    outline: none;
+    transition: 90ms;
+}
+
+.cpf-comodatario:focus {
+    border: 2px solid #17458F;
+}
+
+.cpf-comodatario::placeholder {
+    color:  rgba(158, 158, 158, 0.902);
+    opacity: 1.5;
+}
+
+.div-telefone-residencia {
+    position: relative;
+    left: 553px;
+    top: -213px;
+}
+
+.telefone {
+    font-family: Inter;
+    font-size: 15px;
+    font-weight: 400;
+    position: relative;
+    top: 15px;
+}
+
+.telefone-comodatario {
+    border: 1px solid rgba(158, 158, 158, 0.328);
+    border-radius: 5px;
+    position: relative;
+    padding-left: 10px;
+    box-sizing: border-box;
+    padding: 8px 20px;
+    outline: none;
+    transition: 90ms;
+}
+
+.telefone-comodatario:focus {
+    border: 2px solid #17458F;
+}
+
+.telefone-comodatario::placeholder {
+    color:  rgba(158, 158, 158, 0.902);
+    opacity: 1.5;
+}
+
+.residencia {
+    font-family: Inter;
+    font-size: 15px;
+    font-weight: 400;
+    position: relative;
+    top: 15px;
+}
+
+.residencia-comodatario {
+    border: 1px solid rgba(158, 158, 158, 0.328);
+    border-radius: 5px;
+    position: relative;
+    padding-left: 10px;
+    box-sizing: border-box;
+    padding: 8px 20px;
+    outline: none;
+    transition: 90ms;
+}
+
+.residencia-comodatario:focus {
+    border: 2px solid #17458F;
+}
+
+.residencia-comodatario::placeholder {
+    color:  rgba(158, 158, 158, 0.902);
+    opacity: 1.5;
+}
+
+.div-bairro-numero {
+    position: relative;
+    left: 853px;
+    top: -376px;
+}
+
+.bairro {
+    font-family: Inter;
+    font-size: 15px;
+    font-weight: 400;
+    position: relative;
+    top: 15px;
+}
+
+.bairro-comodatario {
+    border: 1px solid rgba(158, 158, 158, 0.328);
+    border-radius: 5px;
+    position: relative;
+    padding-left: 10px;
+    box-sizing: border-box;
+    padding: 8px 20px;  
+    outline: none;
+    transition: 90ms; 
+}
+
+.bairro-comodatario:focus {
+    border: 2px solid #17458F;
+}
+
+.bairro-comodatario::placeholder {
+    color:  rgba(158, 158, 158, 0.902);
+    opacity: 1.5;
+}
+
+.numero {
+    font-family: Inter;
+    font-size: 15px;
+    font-weight: 400;
+    position: relative;
+    top: 15px;
+}
+
+.numero-comodatario {
+    border: 1px solid rgba(158, 158, 158, 0.328);
+    border-radius: 5px;
+    position: relative;
+    padding-left: 10px;
+    box-sizing: border-box;
+    padding: 8px 20px; 
+    outline: none;
+    transition: 90ms;  
+}
+
+.numero-comodatario:focus {
+    border: 2px solid #17458F;
+}
+
+.numero-comodatario::placeholder {
+    color:  rgba(158, 158, 158, 0.902);
+    opacity: 1.5;
+}
+
+.div-rg {
+    position: relative;
+    left: 1150px;
+    top: -540px;
+}
+
+.rg {
+    font-family: Inter;
+    font-size: 15px;
+    font-weight: 400;
+    position: relative;
+    top: 15px;
+}
+
+.rg-comodatario {
+    border: 1px solid rgba(158, 158, 158, 0.328);
+    border-radius: 5px;
+    position: relative;
+    padding-left: 10px;
+    box-sizing: border-box;
+    padding: 8px 20px; 
+    outline: none;
+    transition: 90ms;
+}
+
+.rg-comodatario:focus {
+    border: 2px solid #17458F;
+}
+
+.rg-comodatario::placeholder {
+    color:  rgba(158, 158, 158, 0.902);
+    opacity: 1.5;
+}
+
+.paciente {
+    color:  #17458F;
+    font-family: Inter;
+    font-size: 13px;
+    position: relative;
+    left: 253px;
+    top: -420px;
+}
+
+.div-nome {
+    position: relative;
+    left: 253px;
+    top: -420px;
+}
+
+.nomeP {
+    font-family: Inter;
+    font-size: 15px;
+    font-weight: 400;
+    position: relative;
+    top: 15px;
+}
+
+.nome-paciente {
+    border: 1px solid rgba(158, 158, 158, 0.328);
+    border-radius: 5px;
+    position: relative;
+    padding-left: 10px;
+    box-sizing: border-box;
+    padding: 8px 20px; 
+    outline: none;
+    transition: 90ms;
+}
+
+.nome-paciente:focus {
+    border: 2px solid #17458F;
+}
+
+.nome-paciente::placeholder {
+    color:  rgba(158, 158, 158, 0.902);
+    opacity: 1.5;
+}  
+
