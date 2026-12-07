@@ -79,7 +79,7 @@ html, body {
 .texto-inicio {
     position: relative;
     font-size: 15px;
-    top: -10px;
+    top: -12px;
     left: 15px;
    
 }
@@ -110,7 +110,7 @@ html, body {
 .texto-novo {
     position: relative;
     font-size: 15px;
-    top: -10px;
+    top: -12px;
     left: 15px;
 }
 
@@ -140,7 +140,7 @@ html, body {
 .texto-pesquisa {
     position: relative;
     font-size: 15px;
-    top: -10px; 
+    top: -12px; 
     left: 15px;
 }
 
@@ -170,7 +170,7 @@ html, body {
 .texto-conta {
     position: relative;
     font-size: 15px;
-    top: -10px; 
+    top: -12px; 
     left: 15px; 
 }
 

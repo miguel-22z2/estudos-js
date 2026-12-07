@@ -4,6 +4,8 @@
 html, body {
     max-width: 100%;
     overflow-x: hidden;
+    margin: 0;
+
 }
 
 .logo-rotary {
@@ -15,17 +17,17 @@ html, body {
 .logo-rotary img {
     width: 11rem;
     z-index: 9999;
-    position: relative;
-    top: 7px;
-    left: 22px;
+    position: fixed;
+    top: 15px;
+    left: 30px;
 }
 
 .div-menu {
     background-color: rgba(158, 158, 158, 0.45);
-    position: relative;
+    position: fixed;
     width: 0.5px;
-    height: 100rem;
-    left: 212px;
+    height: 500rem;
+    left: 220px;
     top: -90rem;
 }
 
@@ -55,7 +57,7 @@ html, body {
 .texto-inicio {
     position: relative;
     font-size: 15px;
-    top: -10px;
+    top: -12px;
     left: 15px;
    
 }
@@ -86,7 +88,7 @@ html, body {
 .texto-novo {
     position: relative;
     font-size: 15px;
-    top: -10px;
+    top: -12px;
     left: 15px;
 }
 
@@ -116,7 +118,7 @@ html, body {
 .texto-pesquisa {
     position: relative;
     font-size: 15px;
-    top: -10px; 
+    top: -12px; 
     left: 15px;
 }
 
@@ -146,7 +148,7 @@ html, body {
 .texto-conta {
     position: relative;
     font-size: 15px;
-    top: -10px; 
+    top: -12px; 
     left: 15px; 
 }
 
@@ -154,20 +156,19 @@ html, body {
     transform: scale(0.90);
 }
 
-
 .comodatario {
     color:  #17458F;
     font-family: Inter;
     font-size: 13px;
     position: relative;
     left: 253px;
-    top: -45px;
+    top: 10px;
 }
 
 .div-nome-cpf {
     position: relative;
     left: 253px;
-    top: -50px;
+    top: 10px;
 }
 
 .nome {
@@ -229,7 +230,7 @@ html, body {
 .div-telefone-residencia {
     position: relative;
     left: 553px;
-    top: -213px;
+    top: -154px;
 }
 
 .telefone {
@@ -291,7 +292,7 @@ html, body {
 .div-bairro-numero {
     position: relative;
     left: 853px;
-    top: -376px;
+    top: -319px;
 }
 
 .bairro {
@@ -353,7 +354,7 @@ html, body {
 .div-rg {
     position: relative;
     left: 1150px;
-    top: -540px;
+    top: -483px;
 }
 
 .rg {
@@ -390,13 +391,13 @@ html, body {
     font-size: 13px;
     position: relative;
     left: 253px;
-    top: -420px;
+    top: -370px;
 }
 
 .div-nome {
     position: relative;
     left: 253px;
-    top: -420px;
+    top: -368px;
 }
 
 .nomeP {
@@ -444,3 +445,415 @@ html, body {
     filter: invert(59%) sepia(55%) saturate(495%) hue-rotate(159deg) brightness(61%) contrast(300%);
 }
 
+.cadeira-rodas {
+    background-color:#0088FF;
+    font-family: Inter;
+    font-size: 13px;
+    color: aliceblue;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    border-radius: 27px;
+    border: 0px;
+    padding: 18px 10px;
+    left: 252px;
+    top: -325px;
+    width: 150px;
+}
+
+.div-cadeira-rodas {
+    position: relative;
+    left: 277px;
+    top: -330px;
+}
+
+.quantidade {
+    font-family: Inter;
+    font-size: 15px;
+    font-weight: 400;
+    position: relative;
+    top: 15px;
+    left: 17px;
+}
+
+.input-cadeira-rodas {
+    border: 1px solid rgba(158, 158, 158, 0.328);
+    border-radius: 5px;
+    position: relative;
+    padding-left: 10px;
+    box-sizing: border-box;
+    padding: 8px 20px; 
+    outline: none;
+    width: 120px;
+    transition: 90ms; 
+}
+
+.input-cadeira-rodas:focus {
+    border: 2px solid #17458F;
+}
+
+.cadeira-banho {
+    background-color:#F7A81B;
+    font-family: Inter;
+    font-size: 13px;
+    color: aliceblue;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    border-radius: 27px;
+    border: 0px;
+    padding: 18px 10px;
+    left: 516px;
+    top: -458px;
+    width: 150px;
+}
+
+.div-cadeira-banho {
+    position: relative;
+    left: 542px;
+    top: -462px; 
+}
+
+.input-cadeira-banho {
+    border: 1px solid rgba(158, 158, 158, 0.328);
+    border-radius: 5px;
+    position: relative;
+    padding-left: 10px;
+    box-sizing: border-box;
+    padding: 8px 20px; 
+    outline: none;
+    width: 120px;
+    transition: 90ms; 
+}
+
+.input-cadeira-banho:focus {
+    border: 2px solid #17458F;
+}
+
+.muletas {
+    background-color:#0FB568;
+    font-family: Inter;
+    font-size: 13px;
+    color: aliceblue;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    border-radius: 27px;
+    border: 0px;
+    padding: 18px 10px;
+    left: 776px;
+    top: -591px;
+    width: 150px;
+}
+
+.div-muletas {
+    position: relative;
+    left: 802px;
+    top: -596px;
+}
+
+.input-muletas {
+    border: 1px solid rgba(158, 158, 158, 0.328);
+    border-radius: 5px;
+    position: relative;
+    padding-left: 10px;
+    box-sizing: border-box;
+    padding: 8px 20px; 
+    outline: none;
+    width: 120px;
+    transition: 90ms; 
+}
+
+.input-muletas:focus {
+    border: 2px solid #17458F;
+}
+
+.andador {
+    background-color:#A80FB5;
+    font-family: Inter;
+    font-size: 13px;
+    color: aliceblue;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    border-radius: 27px;
+    border: 0px;
+    padding: 18px 10px;
+    left: 1036px;
+    top: -724px;
+    width: 150px;
+}
+
+.div-andador {
+    position: relative;
+    left: 1062px;
+    top: -731px;
+}
+
+.input-andador {
+    border: 1px solid rgba(158, 158, 158, 0.328);
+    border-radius: 5px;
+    position: relative;
+    padding-left: 10px;
+    box-sizing: border-box;
+    padding: 8px 20px; 
+    outline: none;
+    width: 120px;
+    transition: 90ms; 
+}
+
+.input-andador:focus {
+    border: 2px solid #17458F;
+}
+
+.bota {
+    background-color:#3FCAE3;
+    font-family: Inter;
+    font-size: 13px;
+    color: aliceblue;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    border-radius: 27px;
+    border: 0px;
+    padding: 18px 10px;
+    left: 1300px;
+    top: -858px;
+    width: 150px;
+}
+
+.div-bota {
+    position: relative;
+    left: 1326px;
+    top: -864px;
+}
+
+.input-bota {
+    border: 1px solid rgba(158, 158, 158, 0.328);
+    border-radius: 5px;
+    position: relative;
+    padding-left: 10px;
+    box-sizing: border-box;
+    padding: 8px 20px; 
+    outline: none;
+    width: 120px;
+    transition: 90ms; 
+}
+
+.input-bota:focus {
+    border: 2px solid #17458F;
+}
+
+.conclusao {
+    color:  #F6A71B;
+    font-family: Inter;
+    font-size: 13px;
+    position: relative;
+    left: 253px;
+    top: -836px;
+}
+
+.div-data-emissao {
+    position: relative;
+    left: 253px;
+    top: -833px;
+}
+
+.data {
+    font-family: Inter;
+    font-size: 15px;
+    font-weight: 400;
+    position: relative;
+    top: 15px;
+}
+
+.input-data {
+    border: 1px solid rgba(158, 158, 158, 0.328);
+    border-radius: 5px;
+    position: relative;
+    padding-left: 10px;
+    box-sizing: border-box;
+    padding: 8px 20px; 
+    outline: none;
+    width: 160px;
+    transition: 90ms; 
+}
+
+.input-data::placeholder {
+    color:  rgba(158, 158, 158, 0.902);
+    opacity: 1.5;
+} 
+
+.div-data-emissao .input-data {
+    display: block;
+}
+
+.campo-previsao {
+    position: absolute;
+    top: 58px;
+    left: 200px;
+    transition: opacity 200ms;
+}
+
+.campo-previsao.oculto {
+    visibility: hidden;
+    opacity: 0;
+}
+
+.botao-permanente {
+    position: absolute;
+    bottom: 0;
+    left: -2px;           
+    height: 36px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    top: 100px;
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    transition: left 300ms;
+}
+
+.toggle {
+    position: relative;
+    width: 50px;
+    height: 30px;
+    box-sizing: border-box;
+    border: 2px solid #888;
+    border-radius: 30px;
+    transition: background-color 250ms, border-color 250ms;
+}
+
+.toggle::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 4px;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: #888;
+    transform: translateY(-50%);
+    transition: left 250ms, background-color 250ms;
+}
+
+.texto-permanente {
+    font-family: Inter;
+    font-size: 15px;
+    color: #555;
+}
+
+.botao-permanente.ativo .toggle {
+    background-color: #34C759;
+    border-color: #34C759;
+}
+
+.botao-permanente.ativo .toggle::after {
+    left: 22px;
+    background-color: #fff;
+}
+
+.div-contrato {
+    position: relative;
+    left: 253px;
+    top: -765px;
+}
+
+.contrato {
+    font-family: Inter;
+    font-size: 15px;
+    font-weight: 400;
+    position: relative;
+    top: 15px;
+}
+
+.input-contrato {
+    border: 1px solid rgba(158, 158, 158, 0.328);
+    border-radius: 5px;
+    position: relative;
+    padding-left: 10px;
+    box-sizing: border-box;
+    padding: 8px 20px; 
+    outline: none;
+    width: 160px;
+    transition: 90ms; 
+}
+
+.input-contrato:focus {
+    border: 2px solid #17458F;
+}
+
+.input-contrato::placeholder {
+    color:  rgba(158, 158, 158, 0.902);
+    opacity: 1.5;
+} 
+
+.div-descricao {
+    position: relative;
+    left: 253px;
+    top: -763px;
+}
+
+.descricao {
+    font-family: Inter;
+    font-size: 15px;
+    font-weight: 400;
+    position: relative;
+    top: 15px;
+}
+
+.input-descricao {
+    border: 1px solid rgba(158, 158, 158, 0.328);
+    border-radius: 5px;
+    position: relative;
+    padding-left: 10px;
+    box-sizing: border-box;
+    padding: 20px 20px; 
+    outline: none;
+    width: 250px;
+    transition: 90ms; 
+}
+
+.input-descricao:focus {
+    border: 2px solid #17458F;
+}
+
+.input-descricao::placeholder {
+    color:  rgba(158, 158, 158, 0.902);
+    opacity: 1.5;
+} 
+
+.botao-concluir-contrato {
+    background-color: rgb(247, 168, 27);
+    font-size: 15px;
+    color: aliceblue;
+    position: relative;
+    display: flex;
+    align-items: center;
+    font-weight: bold;
+    border-radius: 25px;
+    border: 0px;
+    padding: 19px 229px;
+    left: 570px;
+    top: -700px;
+    cursor: pointer;
+    transition: 200ms;
+    margin-bottom: -500px;
+}
+
+
+.botao-concluir-contrato:active {
+    transform: scale(0.90);
+}

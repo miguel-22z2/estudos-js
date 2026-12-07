@@ -1,0 +1,11 @@
+html,body {
+  overflow-x: hidden;
+  max-width: 100%;
+}
+
+.img-contrato {
+    position: relative;
+    left: 700px;
+    top: 100px;
+  
+}
