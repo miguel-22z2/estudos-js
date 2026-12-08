@@ -1,11 +1,188 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap');
+
 html,body {
-  overflow-x: hidden;
+ 
   max-width: 100%;
 }
 
 .img-contrato {
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   position: relative;
+   top: 70px;
+}
+
+.texto-contrato {
+    font-family: Inter;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
     position: relative;
-    left: 700px;
-    top: 100px;
-  
+    top: 65px;
+    font-weight: 500;
+}
+
+.div-contrato {
+    background-color: transparent;
+    border: 3px solid rgba(158, 158, 158, 0.559);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    border-radius: 20px;
+    height: 200px;
+    width: 380px;
+    left: 579px;
+    top: 300px;
+}
+
+.titulo-contrato {
+    font-family: Inter;
+    position: fixed;
+    font-size: 24px;
+    font-weight: 500;
+    top: 300px;
+    left: 595px;
+}
+
+.comodatario-contrato {
+    font-family: Inter;
+    position: fixed;
+    font-size: 14px;
+    top: 340px;
+    left: 597px;
+    font-weight: 400;
+}
+
+.paciente-contrato {
+    font-family: Inter;
+    position: fixed;
+    font-size: 14px;
+    top: 362px;
+    left: 597px;
+    font-weight: 400;
+}
+
+.tipo-contrato {
+    font-family: Inter;
+    position: fixed;
+    font-size: 18px;
+    top: 391px;
+    left: 595px;
+    font-weight: 600;
+}
+
+.tipo-permanente {
+    color: #17458E;
+    font-family: Inter;
+    position: fixed;
+    font-size: 18px;
+    top: 392px;
+    left: 641px;
+    font-weight: 600;
+}
+
+.id {
+    color: #B3B3B3;
+    font-family: Inter;
+    position: fixed;
+    font-size: 13px;
+    top: 291px;
+    left: 913px;
+    font-weight: 600; 
+}
+
+.botoes-contrato {
+    display: flex;
+    gap: 123px;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    top: 220px;
+}
+
+.botoes-lixeira-editar {
+    display: flex;
+    gap: 12px;
+}
+
+
+.botao-contrato {
+    background-color: #17458E;
+    color: white;
+    font-family: Inter;
+    border-radius: 20px;
+    padding: 8px 12px;
+    border: none;
+    font-size: 18px;
+    font-weight: 400;
+    cursor: pointer;
+    transition: 200ms;
+}
+
+.botao-contrato:active {
+    transform: scale(0.90);
+}
+
+.botao-lixeira {
+    background-color: red;
+    font-family: Inter;
+    border-radius: 40px;
+    padding: 8px 0 5px;
+    border: none;
+    font-size: 18px;
+    font-weight: 400;
+    cursor: pointer;
+    transition: 200ms;
+    width: 40px;
+    height: 40px;
+   
+}
+
+.botao-lixeira:active {
+    transform: scale(0.90);
+}
+
+.botao-editar {
+   
+    font-family: Inter;
+   
+    border-radius: 40px;
+    padding: 8px 0 5px;
+    border: none;
+    font-size: 18px;
+    font-weight: 400;
+    cursor: pointer;
+    transition: 200ms;
+    width: 40px;
+    height: 40px;
+   
+}
+
+.botao-editar:active {
+    transform: scale(0.90);
+}
+
+.botao-voltar {
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    position: relative;
+    background-color: rgb(247, 168, 27);
+    font-size: 15px;
+    color: aliceblue;
+    font-weight: bold;
+    border-radius: 25px;
+    border: 0px;
+    padding: 19px 150px;
+    top: 290px;
+    left: 548px;
+    cursor: pointer;
+    transition: 200ms;
+}
+
+.botao-voltar:active {
+    transform: scale(0.90);
 }
