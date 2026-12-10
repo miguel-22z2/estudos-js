@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="tela-ver-contrato.css">
+    <title>Vizualizar Contrato</title>
+</head>
+
+<body>
+    <header>
+        <div class="logo-rotary">
+            <img src="c:\Users\mayara.malini\Documents\img-projeto-dt\Logo_Rotary logo.png" alt="">
+        </div>
+
+
+        <div class="botoes-navegador">
+            <button class="botao-inicio">
+                <img class="icone-home" src="C:\Users\mayara.malini\Documents\img-projeto-dt\casinha.svg">
+                <span class="texto-inicio">Início</span>
+            </button>
+
+            <button class="botao-novo">
+                <img class="icone-novo" src="c:\Users\mayara.malini\Documents\img-projeto-dt\adicionar.svg" alt="">
+                <span class="texto-novo">Novo</span>
+            </button>
+
+            <button class="botao-pesquisar">
+                <img class="icone-pesquisar" src="c:\Users\mayara.malini\Documents\img-projeto-dt\pesquisar.svg" alt="">
+                <span class="texto-pesquisa">Pesquisa</span>
+            </button>
+
+            <button class="botao-conta">
+                <img class="icone-conta" src="c:\Users\mayara.malini\Documents\img-projeto-dt\conta.svg" alt="">
+                <span class="texto-conta">Conta</span>
+            </button>
+        </div>
+
+        <div class="comodatario">
+            <h1>Comodatário</h1>
+        </div>
+
+        <div class="div-nome-cpf">
+            <h3 class="nome">Nome</h3>
+            <input type="text" class="nome-comodatario" placeholder="Nome">
+
+            <h3 class="cpf">CPF</h3>
+            <input type="text" class="cpf-comodatario" placeholder="CPF">
+        </div>
+
+        <div class="div-telefone-residencia">
+            <h3 class="telefone">Telefone</h3>
+            <input type="text" class="telefone-comodatario" placeholder="Telefone">
+
+            <h3 class="residencia">Residência</h3>
+            <input type="text" class="residencia-comodatario" placeholder="Residencia">
+        </div>
+
+        <div class="div-bairro-numero">
+            <h3 class="bairro">Bairro</h3>
+            <input type="text" class="bairro-comodatario" placeholder="Bairro">
+
+            <h3 class="numero">Número</h3>
+            <input type="text" class="numero-comodatario" placeholder="Número">
+        </div>
+
+        <div class="div-rg">
+            <h3 class="rg">RG</h3>
+            <input type="text" class="rg-comodatario" placeholder="RG">
+        </div>
+        </div>
+
+        <div class="paciente">
+            <h1>Paciente</h1>
+        </div>
+
+        <div class="input-paciente">
+            <div class="div-nome">
+                <h3 class="nomeP">Nome</h3>
+                <input type="text" class="nome-paciente" placeholder="Nome">
+            </div>
+        </div>
+
+        <div class="cadeira-rodas">Cadeira de Rodas</div>
+        <div class="div-cadeira-rodas">
+            <h3 class="quantidade">Quantidade</h3>
+            <input type="number" class="input-cadeira-rodas">
+        </div>
+
+        <div class="informacoes">
+            <h1>Informações</h1>
+        </div>
+
+        <div class="div-data-emissao">
+            <div class="campo-emissao">
+                <h3 class="data">Data de Emissão</h3>
+                <input type="date" class="input-data">
+            </div>
+
+            <div class="div-situacao">
+                <h3 class="situacao">Situação</h3>
+                <input type="text" class="input-situacao" placeholder="Permanente">
+            </div>
+
+            <div class="botoes-contrato">
+                <button class="botao-lixeira">
+                    <img src="c:\Users\mayara.malini\Documents\img-projeto-dt\delete_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg"
+                        alt="">
+                </button>
+
+                <button class="botao-editar">
+                    <img src="c:\Users\mayara.malini\Documents\img-projeto-dt\edit_square_24dp_000000_FILL0_wght400_GRAD0_opsz24.svg"
+                        alt="">
+                </button>
+            </div>
+    </header>
+    <dialog id="modalExcluir" class="modal-excluir">
+
+        <div class="form-modal">
+            <button type="button" class="botao-fechar" aria-label="Fechar">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+
+            <h2 class="titulo-modal">
+                Deseja confirmar<br>
+                a <span class="destaque-exclusao">exclusão</span><br>
+                deste contrato?
+            </h2>
+
+            <div class="icones-modal">
+                <img class="icone-lixeira" src="c:\Users\mayara.malini\Documents\img-projeto-dt\Frame.png" alt="">
+                <img class="icone-contrato" src="c:\Users\mayara.malini\Documents\img-projeto-dt\Vector (2).png" alt="">
+            </div>
+
+            <button type="button" class="botao-confirmar">Excluir contrato</button>
+        </div>
+    </dialog>
+
+    <script src="script.js"></script>
+    <script src="tela-ver-contrato.js"></script>
+</body>
+<nav>
+    <div class="div-menu">
+
+    </div>
+</nav>
+<script src="tela-ver-contrato.js"></script>
+<script src="script.js"></script>
+</body>
+
+</html>

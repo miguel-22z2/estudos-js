@@ -1,0 +1,714 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap');
+
+html,body {
+  overflow-x: hidden;
+  height: 100%;
+  margin: 0%;
+  position: relative;
+  
+}
+
+.logo-rotary {
+    display: flex;
+    justify-content: start;
+    align-items: start;
+}
+
+.logo-rotary img {
+    width: 11rem;
+    z-index: 9999;
+    position: fixed;
+    top: 15px;
+    left: 30px;
+}
+
+.div-menu {
+    background-color: rgba(158, 158, 158, 0.45);
+    position: fixed;
+    width: 0.5px;
+    height: 500rem;
+    left: 220px;
+    top: -90rem;
+}
+
+.botoes-navegador button.ativo {
+    background-color:  rgba(158, 158, 158, 0.237);
+}
+
+.botao-inicio {
+    background-color: transparent;
+    border: none;
+    position: fixed;
+    left: 20px;
+    top: 173px;
+    border-radius: 30px;
+    height: 50px;
+    padding: 0 40px 0 40px;
+    cursor: pointer;
+    transition: 200ms;
+}
+
+.icone-home {
+    position: relative;
+    width: 40px;
+    left: -25px;
+}
+
+.texto-inicio {
+    position: relative;
+    font-size: 15px;
+    top: -12px;
+    left: 15px;
+   
+}
+
+.botao-inicio:active {
+    transform: scale(0.90);
+}
+
+.botao-novo {
+    background-color: transparent;
+    border: none;
+    position: fixed;
+    left: 20px;
+    top: 240px;
+    height: 50px;
+    border-radius: 30px;
+    padding: 0 40px 0 40px;
+    cursor: pointer;
+    transition: 200ms; 
+}
+
+.icone-novo {
+    position: relative;
+    width: 40px;
+    left: -25px;
+}
+
+.texto-novo {
+    position: relative;
+    font-size: 15px;
+    top: -12px;
+    left: 15px;
+}
+
+.botao-novo:active {
+    transform: scale(0.90);
+}
+
+.botao-pesquisar {
+    background-color: transparent;
+    border: none;
+    position: fixed;
+    left: 20px;
+    top: 310px;
+    height: 50px;
+    border-radius: 30px;
+    padding: 0 40px 0 40px;
+    cursor: pointer;
+    transition: 200ms;
+}
+
+.icone-pesquisar {
+    position: relative;
+    width: 40px;
+    left: -25px;
+}
+
+.texto-pesquisa {
+    position: relative;
+    font-size: 15px;
+    top: -12px; 
+    left: 15px;
+}
+
+.botao-pesquisar:active {
+    transform: scale(0.90);
+}
+
+.botao-conta {
+    background-color: transparent;
+    border: none;
+    position: fixed;
+    left: 20px;
+    top: 378px;
+    height: 50px;
+    border-radius: 30px;
+    padding: 0 40px 0 40px;
+    cursor: pointer;
+    transition: 200ms;
+}
+
+.icone-conta {
+    position: relative;
+    width: 40px;
+    left: -25px;
+}
+
+.texto-conta {
+    position: relative;
+    font-size: 15px;
+    top: -12px; 
+    left: 15px; 
+}
+
+.botao-conta:active {
+    transform: scale(0.90);
+}
+
+.comodatario {
+    color:  #17458F;
+    font-family: Inter;
+    font-size: 13px;
+    position: relative;
+    left: 253px;
+    top: 10px;
+}
+
+
+.div-nome-cpf {
+    position: relative;
+    left: 253px;
+    top: 10px;
+}
+
+.nome {
+    font-family: Inter;
+    font-size: 15px;
+    font-weight: 400;
+    position: relative;
+    top: 15px;
+}
+
+.nome-comodatario {
+    border: 1px solid rgba(158, 158, 158, 0.328);
+    border-radius: 5px;
+    position: relative;
+    padding-left: 10px;
+    box-sizing: border-box;
+    padding: 8px 20px;
+    outline: none;
+    transition: 90ms;
+}
+
+.nome-comodatario:focus {
+    border: 2px solid #17458F;
+}
+
+.nome-comodatario::placeholder {
+    color:  rgba(158, 158, 158, 0.902);
+    opacity: 1.5;
+}
+
+.cpf {
+    font-family: Inter;
+    font-size: 15px;
+    font-weight: 400;
+    position: relative;
+    top: 15px;
+}
+
+.cpf-comodatario {
+    border: 1px solid rgba(158, 158, 158, 0.328);
+    border-radius: 5px;
+    position: relative;
+    padding-left: 10px;
+    box-sizing: border-box;
+    padding: 8px 20px;
+    outline: none;
+    transition: 90ms;
+}
+
+.cpf-comodatario:focus {
+    border: 2px solid #17458F;
+}
+
+.cpf-comodatario::placeholder {
+    color:  rgba(158, 158, 158, 0.902);
+    opacity: 1.5;
+}
+
+.div-telefone-residencia {
+    position: relative;
+    left: 553px;
+    top: -154px;
+}
+
+.telefone {
+    font-family: Inter;
+    font-size: 15px;
+    font-weight: 400;
+    position: relative;
+    top: 15px;
+}
+
+.telefone-comodatario {
+    border: 1px solid rgba(158, 158, 158, 0.328);
+    border-radius: 5px;
+    position: relative;
+    padding-left: 10px;
+    box-sizing: border-box;
+    padding: 8px 20px;
+    outline: none;
+    transition: 90ms;
+}
+
+.telefone-comodatario:focus {
+    border: 2px solid #17458F;
+}
+
+.telefone-comodatario::placeholder {
+    color:  rgba(158, 158, 158, 0.902);
+    opacity: 1.5;
+}
+
+.residencia {
+    font-family: Inter;
+    font-size: 15px;
+    font-weight: 400;
+    position: relative;
+    top: 15px;
+}
+
+.residencia-comodatario {
+    border: 1px solid rgba(158, 158, 158, 0.328);
+    border-radius: 5px;
+    position: relative;
+    padding-left: 10px;
+    box-sizing: border-box;
+    padding: 8px 20px;
+    outline: none;
+    transition: 90ms;
+}
+
+.residencia-comodatario:focus {
+    border: 2px solid #17458F;
+}
+
+.residencia-comodatario::placeholder {
+    color:  rgba(158, 158, 158, 0.902);
+    opacity: 1.5;
+}
+
+.div-bairro-numero {
+    position: relative;
+    left: 853px;
+    top: -319px;
+}
+
+.bairro {
+    font-family: Inter;
+    font-size: 15px;
+    font-weight: 400;
+    position: relative;
+    top: 15px;
+}
+
+.bairro-comodatario {
+    border: 1px solid rgba(158, 158, 158, 0.328);
+    border-radius: 5px;
+    position: relative;
+    padding-left: 10px;
+    box-sizing: border-box;
+    padding: 8px 20px;  
+    outline: none;
+    transition: 90ms; 
+}
+
+.bairro-comodatario:focus {
+    border: 2px solid #17458F;
+}
+
+.bairro-comodatario::placeholder {
+    color:  rgba(158, 158, 158, 0.902);
+    opacity: 1.5;
+}
+
+.numero {
+    font-family: Inter;
+    font-size: 15px;
+    font-weight: 400;
+    position: relative;
+    top: 15px;
+}
+
+.numero-comodatario {
+    border: 1px solid rgba(158, 158, 158, 0.328);
+    border-radius: 5px;
+    position: relative;
+    padding-left: 10px;
+    box-sizing: border-box;
+    padding: 8px 20px; 
+    outline: none;
+    transition: 90ms;  
+}
+
+.numero-comodatario:focus {
+    border: 2px solid #17458F;
+}
+
+.numero-comodatario::placeholder {
+    color:  rgba(158, 158, 158, 0.902);
+    opacity: 1.5;
+}
+
+.div-rg {
+    position: relative;
+    left: 1150px;
+    top: -483px;
+}
+
+.rg {
+    font-family: Inter;
+    font-size: 15px;
+    font-weight: 400;
+    position: relative;
+    top: 15px;
+}
+
+.rg-comodatario {
+    border: 1px solid rgba(158, 158, 158, 0.328);
+    border-radius: 5px;
+    position: relative;
+    padding-left: 10px;
+    box-sizing: border-box;
+    padding: 8px 20px; 
+    outline: none;
+    transition: 90ms;
+}
+
+.rg-comodatario:focus {
+    border: 2px solid #17458F;
+}
+
+.rg-comodatario::placeholder {
+    color:  rgba(158, 158, 158, 0.902);
+    opacity: 1.5;
+}
+
+.paciente {
+    color:  #17458F;
+    font-family: Inter;
+    font-size: 13px;
+    position: relative;
+    left: 253px;
+    top: -370px;
+}
+
+.div-nome {
+    position: relative;
+    left: 253px;
+    top: -368px;
+}
+
+.nomeP {
+    font-family: Inter;
+    font-size: 15px;
+    font-weight: 400;
+    position: relative;
+    top: 15px;
+}
+
+.nome-paciente {
+    border: 1px solid rgba(158, 158, 158, 0.328);
+    border-radius: 5px;
+    position: relative;
+    padding-left: 10px;
+    box-sizing: border-box;
+    padding: 8px 20px; 
+    outline: none;
+    transition: 90ms;
+}
+
+.nome-paciente:focus {
+    border: 2px solid #17458F;
+}
+
+.nome-paciente::placeholder {
+    color:  rgba(158, 158, 158, 0.902);
+    opacity: 1.5;
+}  
+
+.botoes-navegador button span {
+    color: #888;
+    transition: color 200ms;
+}
+
+.botoes-navegador button.ativo span {
+    color: #005CD6;
+}
+
+.botoes-navegador button img {
+    transition: filter 200ms;
+}
+
+.botoes-navegador button.ativo img {
+    filter: invert(59%) sepia(55%) saturate(495%) hue-rotate(159deg) brightness(61%) contrast(300%);
+}
+
+
+.cadeira-rodas {
+    background-color:#0088FF;
+    font-family: Inter;
+    font-size: 13px;
+    color: aliceblue;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    border-radius: 27px;
+    border: 0px;
+    padding: 18px 10px;
+    left: 252px;
+    top: -325px;
+    width: 150px;
+}
+
+.div-cadeira-rodas {
+    position: relative;
+    left: 470px;
+    top: -413px;
+}
+
+.quantidade {
+    font-family: Inter;
+    font-size: 15px;
+    font-weight: 400;
+    position: relative;
+    top: 15px;
+    left: 17px;
+}
+
+.input-cadeira-rodas {
+    border: 1px solid rgba(158, 158, 158, 0.328);
+    border-radius: 5px;
+    position: relative;
+    padding-left: 10px;
+    box-sizing: border-box;
+    padding: 8px 20px; 
+    outline: none;
+    width: 120px;
+    transition: 90ms; 
+}
+
+.input-cadeira-rodas:focus {
+    border: 2px solid #17458F;
+}
+
+.informacoes {
+    color:  #F6A71B;
+    font-family: Inter;
+    font-size: 13px;
+    position: relative;
+    left: 253px;
+    top: -376px;
+}
+
+.div-data-emissao {
+    position: relative;
+    left: 253px;
+    top: -373px;
+}
+
+.data {
+    font-family: Inter;
+    font-size: 15px;
+    font-weight: 400;
+    position: relative;
+    top: 15px;
+}
+
+.input-data {
+    border: 1px solid rgba(158, 158, 158, 0.328);
+    border-radius: 5px;
+    position: relative;
+    padding-left: 10px;
+    box-sizing: border-box;
+    padding: 8px 20px; 
+    outline: none;
+    width: 160px;
+    transition: 90ms; 
+}
+
+.input-data::placeholder {
+    color:  rgba(158, 158, 158, 0.902);
+    opacity: 1.5;
+} 
+
+.div-data-emissao .input-data {
+    display: block;
+}
+
+.div-situacao {
+    position: relative;
+    left: -1px;
+    top: 5px;
+}
+
+.situacao {
+    font-family: Inter;
+    font-size: 15px;
+    font-weight: 400;
+    position: relative;
+    top: 15px;
+}
+
+.input-situacao {
+    border: 1px solid rgba(158, 158, 158, 0.328);
+    border-radius: 5px;
+    position: relative;
+    padding-left: 10px;
+    box-sizing: border-box;
+    padding: 8px 20px; 
+    outline: none;
+    transition: 90ms;
+}
+
+.botoes-contrato {
+    display: flex;
+    gap: 70px;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    top: 60px;  
+    left: -200px;
+}
+
+.botao-lixeira {
+    background-color: red;
+    font-family: Inter;
+    border-radius: 40px;
+    padding: 8px 0 5px;
+    border: none;
+    font-size: 18px;
+    font-weight: 400;
+    cursor: pointer;
+    transition: 200ms;
+    width: 80px;
+    height: 50px;
+}
+
+.botao-lixeira:active {
+    transform: scale(0.90);
+}
+
+.botao-editar {
+    font-family: Inter;
+    border-radius: 40px;
+    padding: 8px 0 5px;
+    border: none;
+    font-size: 18px;
+    font-weight: 400;
+    cursor: pointer;
+    transition: 200ms;
+    width: 80px;
+    height: 50px;
+}
+
+.botao-editar:active {
+    transform: scale(0.90);
+}
+
+.modal-excluir {
+    width: 90%;
+    max-width: 420px;
+    border: none;
+    border-radius: 20px;
+    padding: 30px 25px;
+    box-sizing: border-box;
+    font-family: Inter;
+    position: relative;
+}
+
+.modal-excluir[open] {
+    animation: aparecer 0.25s ease-out;
+}
+
+.modal-excluir.fechando {
+    animation: sumir 0.2s ease-in forwards;
+}
+
+.modal-excluir::backdrop {
+    background-color: rgba(0, 0, 0, 0.4);
+}
+
+@keyframes aparecer {
+    from { opacity: 0; transform: scale(0.85); }
+    to   { opacity: 1; transform: scale(1); }
+}
+
+@keyframes sumir {
+    from { opacity: 1; transform: scale(1); }
+    to   { opacity: 0; transform: scale(0.85); }
+}
+
+
+.form-modal {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.botao-fechar {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #000;
+    padding: 5px;
+}
+
+.titulo-modal {
+    font-size: 24px;
+    font-weight: 500;
+    color: #000;
+    line-height: 1.3;
+    margin: 15px 0 30px;
+}
+
+.destaque-exclusao {
+    color: red;
+}
+
+.icones-modal {
+    display: flex;
+    gap: 40px;
+    margin-bottom: 50px;
+}
+
+.icone-lixeira {
+    position: relative;
+    width: 80px;
+    height: 80px;
+    top: -5px;
+}
+
+.icone-contrato {
+    position: relative;
+    width: 70px;
+    height: 60px;
+    top: 10px;
+}
+
+.botao-confirmar {
+    width: 100%;
+    max-width: 400px;
+    background-color: #FF3B3B;
+    color: white;
+    font-family: Inter;
+    font-size: 15px;
+    font-weight: 600;
+    border: none;
+    border-radius: 40px;
+    padding: 16px;
+    cursor: pointer;
+    transition: 200ms;
+}
+
+.botao-confirmar:active {
+    transform: scale(0.95);
+}
